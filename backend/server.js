@@ -14,7 +14,7 @@ const app = express();
 
 // UPDATED CORS: Vercel production ke liye safe settings
 app.use(cors({
-  origin: ["https://help-ai-eight.vercel.app"], // <-- Yahan apna frontend URL lagayein
+  origin: ["https://help-ai-gxef.vercel.app"], // <-- Yahan apna frontend URL lagayein
   methods: ["GET", "POST", "PUT", "DELETE"],
   credentials: true
 }));
